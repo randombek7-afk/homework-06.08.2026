@@ -1,0 +1,211 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.banner{
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background-color: #E3516E;
+}
+.box{
+    position: relative;
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    background-color: #E3516E;
+    top: 125px;
+    left: 500px;
+}
+.first{
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    background-color: #FADE8B;
+}
+.second{
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #FADE8B;
+    top: 30px;
+    left: 130px;
+}
+.third{
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    background-color: #FADE8B;
+    left: 200px;
+}
+.fourth{
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #FADE8B;
+    top: 30px;
+    left: 330px;
+}
+.fifth{
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    background-color: #FADE8B;
+    left: 400px;
+}
+.sixth{
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #FADE8B;
+    top: 130px;
+    left: 30px;
+}
+.seventh{
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    background-color: #FADE8B;
+    top: 100px;
+    left: 100px;
+}
+.eighth{
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #FADE8B;
+    top: 130px;
+    left: 230px;
+}
+.ninth{
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    background-color: #FADE8B;
+    top: 100px;
+    left: 300px;
+}
+.tenth{
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #FADE8B;
+    top: 130px;
+    left: 430px;
+}
+.eleventh{
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    background-color: #FADE8B;
+    top: 200px;
+    left: 0px;
+}
+.twelfth{
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    background-color: #FADE8B;
+    top: 200px;
+    left: 200px;
+}
+.thirteenth{
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    background-color: #FADE8B;
+    top: 200px;
+    left: 400px;
+}
+.fourteenth{
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #FADE8B;
+    top: 330px;
+    left: 30px;
+}
+.fifteenth{
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    background-color: #FADE8B;
+    top: 300px;
+    left: 100px;
+}
+.sixteenth{
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #FADE8B;
+    top: 330px;
+    left: 230px;
+}
+.seventeenth{
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    background-color: #FADE8B;
+    top: 300px;
+    left: 300px;
+}
+.eighteenth{
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #FADE8B;
+    top: 330px;
+    left: 430px;
+}
+.nineteenth{
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    background-color: #FADE8B;
+    top: 400px;
+    left: 0px;
+}
+.twentieth{
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #FADE8B;
+    top: 430px;
+    left: 130px;
+}
+.twenty-first{
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    background-color: #FADE8B;
+    top: 400px;
+    left: 200px;
+}
+.twenty-second{
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #FADE8B;
+    top: 430px;
+    left: 330px;
+}
+.twenty-third{
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    background-color: #FADE8B;
+    top: 400px;
+    left: 400px;
+}
+
